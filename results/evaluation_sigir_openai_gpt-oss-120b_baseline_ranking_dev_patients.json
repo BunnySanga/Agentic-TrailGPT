@@ -40,6 +40,12 @@
       }
     }
   },
+  "trialgpt": {
+    "patients": 6,
+    "ndcg@10": 0.5875502428535162,
+    "p@10": 0.18333333333333335
+  },
+  "comparisons": {},
   "cost": {
     "patients": 6,
     "trials": 258,
